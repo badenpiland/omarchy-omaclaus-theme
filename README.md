@@ -2,7 +2,7 @@
 
 A classic **Christmas** theme for [Omarchy](https://omarchy.org/)
 
-Deep cabin-evergreen ground (`#0b120d`), warm candlelit snow cream (`#f4efe4`), classic Santa crimson (`#e84a3c`), roaring hearth amber (`#e88c38`), moonlit tinsel gold (`#f4c152`), evergreen pine (`#4ec474`), and frosted window snow-blue (`#7ac2d9`).
+Locked to a strict classic holiday palette: coal black (`#0d0f0d`), warm snow white (`#f5f2eb`), Santa red (`#d93829`), classic pine green (`#2e8b57`), tinsel gold (`#e5b84b`), antique brass (`#c98a32`), deep holly (`#9e2a2b`), and cabin timber brown (`#8c5a32`).
 
 ![Omaclaus](preview.png)
 
@@ -22,20 +22,19 @@ omarchy theme set omaclaus
 
 | Swatch | Role | Hex | Notes |
 |:------:|------|-----|-------|
-| ![#0b120d](https://placehold.co/20x20/0b120d/0b120d.png) | Background | `#0b120d` | Deep cabin-evergreen ground |
-| ![#070c09](https://placehold.co/20x20/070c09/070c09.png) | Dark Background | `#070c09` | Deep winter night shadow |
-| ![#16241b](https://placehold.co/20x20/16241b/16241b.png) | Lighter Background | `#16241b` | Elevated pine panel |
-| ![#f4efe4](https://placehold.co/20x20/f4efe4/f4efe4.png) | Foreground | `#f4efe4` | Warm candlelit snow cream |
-| ![#839c8c](https://placehold.co/20x20/839c8c/839c8c.png) | Muted Foreground | `#839c8c` | Frosted pine needle |
-| ![#e84a3c](https://placehold.co/20x20/e84a3c/e84a3c.png) | Accent | `#e84a3c` | Classic Santa crimson |
-| ![#e6453d](https://placehold.co/20x20/e6453d/e6453d.png) | Red | `#e6453d` | Santa suit & stockings |
-| ![#e88c38](https://placehold.co/20x20/e88c38/e88c38.png) | Orange | `#e88c38` | Roaring fireplace & lantern amber |
-| ![#f4c152](https://placehold.co/20x20/f4c152/f4c152.png) | Yellow | `#f4c152` | Golden moon, fairy lights & star topper |
-| ![#4ec474](https://placehold.co/20x20/4ec474/4ec474.png) | Green | `#4ec474` | Evergreen tree & holly garland |
-| ![#7ac2d9](https://placehold.co/20x20/7ac2d9/7ac2d9.png) | Cyan | `#7ac2d9` | Frosted window & moonlit snow blue |
-| ![#5b9bd5](https://placehold.co/20x20/5b9bd5/5b9bd5.png) | Blue | `#5b9bd5` | Starry winter midnight sky |
-| ![#d96b88](https://placehold.co/20x20/d96b88/d96b88.png) | Magenta | `#d96b88` | Cranberry ribbon |
-| ![#a66838](https://placehold.co/20x20/a66838/a66838.png) | Brown | `#a66838` | Warm firelit cabin timber |
+| ![#0d0f0d](https://placehold.co/20x20/0d0f0d/0d0f0d.png) | Background | `#0d0f0d` | Deep pine-black ground |
+| ![#070807](https://placehold.co/20x20/070807/070807.png) | Dark Background | `#070807` | Coal black shadow |
+| ![#191e19](https://placehold.co/20x20/191e19/191e19.png) | Lighter Background | `#191e19` | Dark spruce panel |
+| ![#f5f2eb](https://placehold.co/20x20/f5f2eb/f5f2eb.png) | Foreground | `#f5f2eb` | Warm snow white |
+| ![#968f80](https://placehold.co/20x20/968f80/968f80.png) | Muted Foreground | `#968f80` | Weathered parchment |
+| ![#d93829](https://placehold.co/20x20/d93829/d93829.png) | Accent / Red | `#d93829` | Classic Santa red |
+| ![#9e2a2b](https://placehold.co/20x20/9e2a2b/9e2a2b.png) | Magenta | `#9e2a2b` | Deep holly berry |
+| ![#2e8b57](https://placehold.co/20x20/2e8b57/2e8b57.png) | Green | `#2e8b57` | Classic Christmas pine |
+| ![#3d6e52](https://placehold.co/20x20/3d6e52/3d6e52.png) | Cyan | `#3d6e52` | Deep balsam fir |
+| ![#e5b84b](https://placehold.co/20x20/e5b84b/e5b84b.png) | Yellow | `#e5b84b` | Tinsel gold & fairy lights |
+| ![#c98a32](https://placehold.co/20x20/c98a32/c98a32.png) | Orange | `#c98a32` | Antique brass |
+| ![#a67c52](https://placehold.co/20x20/a67c52/a67c52.png) | Blue | `#a67c52` | Warm oak & gingerbread |
+| ![#8c5a32](https://placehold.co/20x20/8c5a32/8c5a32.png) | Brown | `#8c5a32` | Cabin timber brown |
 
 ## Wallpapers
 
