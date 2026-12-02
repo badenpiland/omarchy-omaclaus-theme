@@ -20,22 +20,22 @@ omarchy theme set omaclaus
 
 ## Palette
 
-| Role | Hex | Notes |
-|------|-----|-------|
-| Background | `#0b120d` | Deep cabin-evergreen ground (matches 8K ASCII canvas) |
-| Dark Background | `#070c09` | Deep winter night shadow |
-| Lighter Background | `#16241b` | Elevated pine panel |
-| Foreground | `#f4efe4` | Warm candlelit snow cream |
-| Muted Foreground | `#839c8c` | Frosted pine needle |
-| Accent | `#e84a3c` | Classic Santa crimson |
-| Red | `#e6453d` | Santa suit & stockings |
-| Orange | `#e88c38` | Roaring fireplace & lantern amber |
-| Yellow | `#f4c152` | Golden moon, fairy lights & star topper |
-| Green | `#4ec474` | Evergreen tree & holly garland |
-| Cyan | `#7ac2d9` | Frosted window & moonlit snow blue |
-| Blue | `#5b9bd5` | Starry winter midnight sky |
-| Magenta | `#d96b88` | Cranberry ribbon |
-| Brown | `#a66838` | Warm firelit cabin timber |
+| Swatch | Role | Hex | Notes |
+|:------:|------|-----|-------|
+| ![#0b120d](https://placehold.co/20x20/0b120d/0b120d.png) | Background | `#0b120d` | Deep cabin-evergreen ground |
+| ![#070c09](https://placehold.co/20x20/070c09/070c09.png) | Dark Background | `#070c09` | Deep winter night shadow |
+| ![#16241b](https://placehold.co/20x20/16241b/16241b.png) | Lighter Background | `#16241b` | Elevated pine panel |
+| ![#f4efe4](https://placehold.co/20x20/f4efe4/f4efe4.png) | Foreground | `#f4efe4` | Warm candlelit snow cream |
+| ![#839c8c](https://placehold.co/20x20/839c8c/839c8c.png) | Muted Foreground | `#839c8c` | Frosted pine needle |
+| ![#e84a3c](https://placehold.co/20x20/e84a3c/e84a3c.png) | Accent | `#e84a3c` | Classic Santa crimson |
+| ![#e6453d](https://placehold.co/20x20/e6453d/e6453d.png) | Red | `#e6453d` | Santa suit & stockings |
+| ![#e88c38](https://placehold.co/20x20/e88c38/e88c38.png) | Orange | `#e88c38` | Roaring fireplace & lantern amber |
+| ![#f4c152](https://placehold.co/20x20/f4c152/f4c152.png) | Yellow | `#f4c152` | Golden moon, fairy lights & star topper |
+| ![#4ec474](https://placehold.co/20x20/4ec474/4ec474.png) | Green | `#4ec474` | Evergreen tree & holly garland |
+| ![#7ac2d9](https://placehold.co/20x20/7ac2d9/7ac2d9.png) | Cyan | `#7ac2d9` | Frosted window & moonlit snow blue |
+| ![#5b9bd5](https://placehold.co/20x20/5b9bd5/5b9bd5.png) | Blue | `#5b9bd5` | Starry winter midnight sky |
+| ![#d96b88](https://placehold.co/20x20/d96b88/d96b88.png) | Magenta | `#d96b88` | Cranberry ribbon |
+| ![#a66838](https://placehold.co/20x20/a66838/a66838.png) | Brown | `#a66838` | Warm firelit cabin timber |
 
 ## Wallpapers
 
