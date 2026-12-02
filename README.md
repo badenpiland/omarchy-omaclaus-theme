@@ -1,6 +1,6 @@
 # Omaclaus
 
-A cozy, nostalgic, **ChristmasMAX** dark theme for [Omarchy](https://omarchy.org/), paired with **true native 8K (`7680×4320`) color-mapped ASCII** holiday wallpapers.
+A classic **Christmas** theme for [Omarchy](https://omarchy.org/)
 
 Deep cabin-evergreen ground (`#0b120d`), warm candlelit snow cream (`#f4efe4`), classic Santa crimson (`#e84a3c`), roaring hearth amber (`#e88c38`), moonlit tinsel gold (`#f4c152`), evergreen pine (`#4ec474`), and frosted window snow-blue (`#7ac2d9`).
 
