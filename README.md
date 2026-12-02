@@ -18,6 +18,12 @@ Switch to it any time after installing:
 omarchy theme set omaclaus
 ```
 
+To pull future updates while Omaclaus is active:
+
+```bash
+omarchy theme update && omarchy theme refresh
+```
+
 ## Palette
 
 | Swatch | Role | Hex | Notes |
@@ -45,6 +51,7 @@ Cycle backgrounds with `Super + Ctrl + Space` (or `omarchy theme bg next`).
 | `backgrounds/0-omaclaus-quattro.webp` | `6144×3456` (6K 16:9, 16:10-safe) | Full Art (Real-ESRGAN 4×) | ChristmasMAX spoof of Tokyo Night's Group B rally Quattro — Santa at the wheel, lit tree & gifts on the roof, holly wreath over the grille, `OMACLAUS` livery & banner. |
 | `backgrounds/1-swirl-rudolph.webp` | `5440×3060` (16:9, 16:10-safe) | Full Art (Real-ESRGAN 4×) | ChristmasMAX spoof of Tokyo Night's `3-swirl-buck` — Rudolph silhouette with glowing red nose, fairy-lit antlers, sleigh-bell collar, and evergreen/crimson/gold swirls. |
 | `backgrounds/2-santa-climber.webp` | `5440×3060` (16:9, 16:10-safe) | Colored-Ink Risograph (Real-ESRGAN 4×) | Christmas spoof of Solitude's `3-climb` — gritty Santa hauling his gift sack up a snowy ridge in vintage pine-green, holly-red, brass-gold, and sepia manga ink on matte parchment. |
+| `backgrounds/3-dot-santa-hands.webp` | `6144×3456` (6K 16:9, 16:10-safe) | Vector Dot-Lattice (Native 6K) | Christmas spoof of Matte Black's `2-dot-hands` — *Creation of Adam* dot matrix with Santa's red fur-cuffed hand passing a pine-green & gold-ribbon gift to a reaching child's hand on coal black. |
 | `backgrounds/omarchy.webp` | `5440×3060` (16:9, 16:10-safe) | Full Art (Real-ESRGAN 4×) | ChristmasMAX `OMARCHY` pixel-block wordmark with snow caps, Santa hat, evergreen pine garland, holly berries, and warm fairy lights. |
 
 ![Omaclaus Quattro](backgrounds/0-omaclaus-quattro.webp)
@@ -52,6 +59,8 @@ Cycle backgrounds with `Super + Ctrl + Space` (or `omarchy theme bg next`).
 ![Swirl Rudolph](backgrounds/1-swirl-rudolph.webp)
 
 ![Santa the Climber](backgrounds/2-santa-climber.webp)
+
+![Dot Santa Hands](backgrounds/3-dot-santa-hands.webp)
 
 ![Omarchy ChristmasMAX Wordmark](backgrounds/omarchy.webp)
 
